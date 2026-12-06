@@ -1,0 +1,31 @@
+﻿coluna;tabela;tipo;ausentes;% ausentes;valores_unicos;situacao
+ano;fato_inscritos;int64;0;0,0;11;completa
+nivel;fato_inscritos;object;0;0,0;3;completa
+regiao;fato_inscritos;object;0;0,0;6;completa
+uf;fato_inscritos;object;66;18,18;27;com ausentes
+sigla_uf;fato_inscritos;object;66;18,18;27;com ausentes
+inscritos;fato_inscritos;int64;0;0,0;363;completa
+ano;fato_presenca;int64;0;0,0;11;completa
+nivel;fato_presenca;object;0;0,0;3;completa
+regiao;fato_presenca;object;0;0,0;6;completa
+uf;fato_presenca;object;594;18,18;27;com ausentes
+sigla_uf;fato_presenca;object;594;18,18;27;com ausentes
+situacao;fato_presenca;object;0;0,0;9;completa
+inscritos_situacao;fato_presenca;int64;0;0,0;1646;completa
+inscritos_total_aba12;fato_presenca;int64;0;0,0;363;completa
+ano;fato_desempenho;int64;0;0,0;11;completa
+nivel;fato_desempenho;object;0;0,0;3;completa
+regiao;fato_desempenho;object;0;0,0;6;completa
+uf;fato_desempenho;object;330;18,18;27;com ausentes
+sigla_uf;fato_desempenho;object;330;18,18;27;com ausentes
+area;fato_desempenho;object;0;0,0;5;completa
+participantes;fato_desempenho;int64;0;0,0;1088;completa
+media;fato_desempenho;float64;0;0,0;1815;completa
+mediana;fato_desempenho;float64;0;0,0;873;completa
+moda;fato_desempenho;float64;0;0,0;640;completa
+minimo;fato_desempenho;float64;0;0,0;15;completa
+maximo;fato_desempenho;float64;0;0,0;624;completa
+desvio_padrao;fato_desempenho;float64;0;0,0;1815;completa
+regiao;dim_uf;object;0;0,0;5;completa
+uf;dim_uf;object;0;0,0;27;completa
+sigla_uf;dim_uf;object;0;0,0;27;completa

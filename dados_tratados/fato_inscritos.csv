@@ -1,0 +1,364 @@
+﻿ano;nivel;regiao;uf;sigla_uf;inscritos
+2015;Brasil;Brasil;;;7746427
+2015;Região;Norte;;;815311
+2015;UF;Norte;Rondônia;RO;91044
+2015;UF;Norte;Acre;AC;55406
+2015;UF;Norte;Amazonas;AM;156595
+2015;UF;Norte;Roraima;RR;22221
+2015;UF;Norte;Pará;PA;367330
+2015;UF;Norte;Amapá;AP;54693
+2015;UF;Norte;Tocantins;TO;68022
+2015;Região;Nordeste;;;2481197
+2015;UF;Nordeste;Maranhão;MA;268361
+2015;UF;Nordeste;Piauí;PI;153892
+2015;UF;Nordeste;Ceará;CE;459430
+2015;UF;Nordeste;Rio Grande do Norte;RN;179907
+2015;UF;Nordeste;Paraíba;PB;204060
+2015;UF;Nordeste;Pernambuco;PE;390112
+2015;UF;Nordeste;Alagoas;AL;137247
+2015;UF;Nordeste;Sergipe;SE;107787
+2015;UF;Nordeste;Bahia;BA;580401
+2015;Região;Sudeste;;;2824846
+2015;UF;Sudeste;Minas Gerais;MG;869386
+2015;UF;Sudeste;Espírito Santo;ES;153992
+2015;UF;Sudeste;Rio de Janeiro;RJ;544002
+2015;UF;Sudeste;São Paulo;SP;1257466
+2015;Região;Sul;;;919764
+2015;UF;Sul;Paraná;PR;338195
+2015;UF;Sul;Santa Catarina;SC;162874
+2015;UF;Sul;Rio Grande do Sul;RS;418695
+2015;Região;Centro-Oeste;;;705309
+2015;UF;Centro-Oeste;Mato Grosso do Sul;MS;132211
+2015;UF;Centro-Oeste;Mato Grosso;MT;149433
+2015;UF;Centro-Oeste;Goiás;GO;263225
+2015;UF;Centro-Oeste;Distrito Federal;DF;160440
+2016;Brasil;Brasil;;;8627367
+2016;Região;Norte;;;956115
+2016;UF;Norte;Rondônia;RO;100101
+2016;UF;Norte;Acre;AC;60220
+2016;UF;Norte;Amazonas;AM;193830
+2016;UF;Norte;Roraima;RR;24111
+2016;UF;Norte;Pará;PA;441188
+2016;UF;Norte;Amapá;AP;60064
+2016;UF;Norte;Tocantins;TO;76601
+2016;Região;Nordeste;;;2816054
+2016;UF;Nordeste;Maranhão;MA;326960
+2016;UF;Nordeste;Piauí;PI;186808
+2016;UF;Nordeste;Ceará;CE;516359
+2016;UF;Nordeste;Rio Grande do Norte;RN;194740
+2016;UF;Nordeste;Paraíba;PB;222920
+2016;UF;Nordeste;Pernambuco;PE;441345
+2016;UF;Nordeste;Alagoas;AL;146277
+2016;UF;Nordeste;Sergipe;SE;115453
+2016;UF;Nordeste;Bahia;BA;665192
+2016;Região;Sudeste;;;3081767
+2016;UF;Sudeste;Minas Gerais;MG;954219
+2016;UF;Sudeste;Espírito Santo;ES;172858
+2016;UF;Sudeste;Rio de Janeiro;RJ;548687
+2016;UF;Sudeste;São Paulo;SP;1406003
+2016;Região;Sul;;;1017112
+2016;UF;Sul;Paraná;PR;420641
+2016;UF;Sul;Santa Catarina;SC;176891
+2016;UF;Sul;Rio Grande do Sul;RS;419580
+2016;Região;Centro-Oeste;;;756319
+2016;UF;Centro-Oeste;Mato Grosso do Sul;MS;140082
+2016;UF;Centro-Oeste;Mato Grosso;MT;163250
+2016;UF;Centro-Oeste;Goiás;GO;286980
+2016;UF;Centro-Oeste;Distrito Federal;DF;166007
+2017;Brasil;Brasil;;;6731341
+2017;Região;Norte;;;795572
+2017;UF;Norte;Rondônia;RO;80433
+2017;UF;Norte;Acre;AC;53659
+2017;UF;Norte;Amazonas;AM;165171
+2017;UF;Norte;Roraima;RR;20215
+2017;UF;Norte;Pará;PA;356845
+2017;UF;Norte;Amapá;AP;50852
+2017;UF;Norte;Tocantins;TO;68397
+2017;Região;Nordeste;;;2223044
+2017;UF;Nordeste;Maranhão;MA;287971
+2017;UF;Nordeste;Piauí;PI;147553
+2017;UF;Nordeste;Ceará;CE;366345
+2017;UF;Nordeste;Rio Grande do Norte;RN;159076
+2017;UF;Nordeste;Paraíba;PB;189876
+2017;UF;Nordeste;Pernambuco;PE;367435
+2017;UF;Nordeste;Alagoas;AL;121049
+2017;UF;Nordeste;Sergipe;SE;90271
+2017;UF;Nordeste;Bahia;BA;493468
+2017;Região;Sudeste;;;2441777
+2017;UF;Sudeste;Minas Gerais;MG;731308
+2017;UF;Sudeste;Espírito Santo;ES;137531
+2017;UF;Sudeste;Rio de Janeiro;RJ;439114
+2017;UF;Sudeste;São Paulo;SP;1133824
+2017;Região;Sul;;;709331
+2017;UF;Sul;Paraná;PR;287271
+2017;UF;Sul;Santa Catarina;SC;127087
+2017;UF;Sul;Rio Grande do Sul;RS;294973
+2017;Região;Centro-Oeste;;;561617
+2017;UF;Centro-Oeste;Mato Grosso do Sul;MS;92198
+2017;UF;Centro-Oeste;Mato Grosso;MT;126254
+2017;UF;Centro-Oeste;Goiás;GO;219996
+2017;UF;Centro-Oeste;Distrito Federal;DF;123169
+2018;Brasil;Brasil;;;5513747
+2018;Região;Norte;;;616950
+2018;UF;Norte;Rondônia;RO;62266
+2018;UF;Norte;Acre;AC;37785
+2018;UF;Norte;Amazonas;AM;123755
+2018;UF;Norte;Roraima;RR;14029
+2018;UF;Norte;Pará;PA;283861
+2018;UF;Norte;Amapá;AP;40109
+2018;UF;Norte;Tocantins;TO;55145
+2018;Região;Nordeste;;;1812239
+2018;UF;Nordeste;Maranhão;MA;218462
+2018;UF;Nordeste;Piauí;PI;118350
+2018;UF;Nordeste;Ceará;CE;329406
+2018;UF;Nordeste;Rio Grande do Norte;RN;124039
+2018;UF;Nordeste;Paraíba;PB;152049
+2018;UF;Nordeste;Pernambuco;PE;304302
+2018;UF;Nordeste;Alagoas;AL;89670
+2018;UF;Nordeste;Sergipe;SE;74633
+2018;UF;Nordeste;Bahia;BA;401328
+2018;Região;Sudeste;;;2015896
+2018;UF;Sudeste;Minas Gerais;MG;587471
+2018;UF;Sudeste;Espírito Santo;ES;112173
+2018;UF;Sudeste;Rio de Janeiro;RJ;382078
+2018;UF;Sudeste;São Paulo;SP;934174
+2018;Região;Sul;;;604021
+2018;UF;Sul;Paraná;PR;236533
+2018;UF;Sul;Santa Catarina;SC;123933
+2018;UF;Sul;Rio Grande do Sul;RS;243555
+2018;Região;Centro-Oeste;;;464641
+2018;UF;Centro-Oeste;Mato Grosso do Sul;MS;72319
+2018;UF;Centro-Oeste;Mato Grosso;MT;96762
+2018;UF;Centro-Oeste;Goiás;GO;191029
+2018;UF;Centro-Oeste;Distrito Federal;DF;104531
+2019;Brasil;Brasil;;;5095270
+2019;Região;Norte;;;598987
+2019;UF;Norte;Rondônia;RO;58885
+2019;UF;Norte;Acre;AC;38229
+2019;UF;Norte;Amazonas;AM;118087
+2019;UF;Norte;Roraima;RR;12947
+2019;UF;Norte;Pará;PA;281518
+2019;UF;Norte;Amapá;AP;42140
+2019;UF;Norte;Tocantins;TO;47181
+2019;Região;Nordeste;;;1741107
+2019;UF;Nordeste;Maranhão;MA;219673
+2019;UF;Nordeste;Piauí;PI;121181
+2019;UF;Nordeste;Ceará;CE;295870
+2019;UF;Nordeste;Rio Grande do Norte;RN;119179
+2019;UF;Nordeste;Paraíba;PB;147780
+2019;UF;Nordeste;Pernambuco;PE;271727
+2019;UF;Nordeste;Alagoas;AL;91707
+2019;UF;Nordeste;Sergipe;SE;75895
+2019;UF;Nordeste;Bahia;BA;398095
+2019;Região;Sudeste;;;1793813
+2019;UF;Sudeste;Minas Gerais;MG;538896
+2019;UF;Sudeste;Espírito Santo;ES;102435
+2019;UF;Sudeste;Rio de Janeiro;RJ;338710
+2019;UF;Sudeste;São Paulo;SP;813772
+2019;Região;Sul;;;538358
+2019;UF;Sul;Paraná;PR;210080
+2019;UF;Sul;Santa Catarina;SC;109515
+2019;UF;Sul;Rio Grande do Sul;RS;218763
+2019;Região;Centro-Oeste;;;423005
+2019;UF;Centro-Oeste;Mato Grosso do Sul;MS;70157
+2019;UF;Centro-Oeste;Mato Grosso;MT;88349
+2019;UF;Centro-Oeste;Goiás;GO;170147
+2019;UF;Centro-Oeste;Distrito Federal;DF;94352
+2020;Brasil;Brasil;;;5783109
+2020;Região;Norte;;;731022
+2020;UF;Norte;Rondônia;RO;69795
+2020;UF;Norte;Acre;AC;41164
+2020;UF;Norte;Amazonas;AM;163570
+2020;UF;Norte;Roraima;RR;16915
+2020;UF;Norte;Pará;PA;332832
+2020;UF;Norte;Amapá;AP;46648
+2020;UF;Norte;Tocantins;TO;60098
+2020;Região;Nordeste;;;1948488
+2020;UF;Nordeste;Maranhão;MA;239663
+2020;UF;Nordeste;Piauí;PI;134275
+2020;UF;Nordeste;Ceará;CE;326640
+2020;UF;Nordeste;Rio Grande do Norte;RN;130859
+2020;UF;Nordeste;Paraíba;PB;165875
+2020;UF;Nordeste;Pernambuco;PE;311667
+2020;UF;Nordeste;Alagoas;AL;104446
+2020;UF;Nordeste;Sergipe;SE;85578
+2020;UF;Nordeste;Bahia;BA;449485
+2020;Região;Sudeste;;;1982110
+2020;UF;Sudeste;Minas Gerais;MG;581197
+2020;UF;Sudeste;Espírito Santo;ES;105977
+2020;UF;Sudeste;Rio de Janeiro;RJ;386684
+2020;UF;Sudeste;São Paulo;SP;908252
+2020;Região;Sul;;;608116
+2020;UF;Sul;Paraná;PR;238600
+2020;UF;Sul;Santa Catarina;SC;120133
+2020;UF;Sul;Rio Grande do Sul;RS;249383
+2020;Região;Centro-Oeste;;;513373
+2020;UF;Centro-Oeste;Mato Grosso do Sul;MS;84382
+2020;UF;Centro-Oeste;Mato Grosso;MT;101851
+2020;UF;Centro-Oeste;Goiás;GO;212566
+2020;UF;Centro-Oeste;Distrito Federal;DF;114574
+2021;Brasil;Brasil;;;3389832
+2021;Região;Norte;;;391206
+2021;UF;Norte;Rondônia;RO;33016
+2021;UF;Norte;Acre;AC;20059
+2021;UF;Norte;Amazonas;AM;90057
+2021;UF;Norte;Roraima;RR;8079
+2021;UF;Norte;Pará;PA;186875
+2021;UF;Norte;Amapá;AP;21666
+2021;UF;Norte;Tocantins;TO;31454
+2021;Região;Nordeste;;;1181578
+2021;UF;Nordeste;Maranhão;MA;128477
+2021;UF;Nordeste;Piauí;PI;79867
+2021;UF;Nordeste;Ceará;CE;221322
+2021;UF;Nordeste;Rio Grande do Norte;RN;80427
+2021;UF;Nordeste;Paraíba;PB;103091
+2021;UF;Nordeste;Pernambuco;PE;190664
+2021;UF;Nordeste;Alagoas;AL;57663
+2021;UF;Nordeste;Sergipe;SE;52369
+2021;UF;Nordeste;Bahia;BA;267698
+2021;Região;Sudeste;;;1140569
+2021;UF;Sudeste;Minas Gerais;MG;330515
+2021;UF;Sudeste;Espírito Santo;ES;64177
+2021;UF;Sudeste;Rio de Janeiro;RJ;237894
+2021;UF;Sudeste;São Paulo;SP;507983
+2021;Região;Sul;;;374248
+2021;UF;Sul;Paraná;PR;143877
+2021;UF;Sul;Santa Catarina;SC;79484
+2021;UF;Sul;Rio Grande do Sul;RS;150887
+2021;Região;Centro-Oeste;;;302231
+2021;UF;Centro-Oeste;Mato Grosso do Sul;MS;42237
+2021;UF;Centro-Oeste;Mato Grosso;MT;55813
+2021;UF;Centro-Oeste;Goiás;GO;138338
+2021;UF;Centro-Oeste;Distrito Federal;DF;65843
+2022;Brasil;Brasil;;;3476105
+2022;Região;Norte;;;399922
+2022;UF;Norte;Rondônia;RO;32107
+2022;UF;Norte;Acre;AC;22248
+2022;UF;Norte;Amazonas;AM;80976
+2022;UF;Norte;Roraima;RR;8430
+2022;UF;Norte;Pará;PA;203914
+2022;UF;Norte;Amapá;AP;22388
+2022;UF;Norte;Tocantins;TO;29859
+2022;Região;Nordeste;;;1212182
+2022;UF;Nordeste;Maranhão;MA;133981
+2022;UF;Nordeste;Piauí;PI;84068
+2022;UF;Nordeste;Ceará;CE;227145
+2022;UF;Nordeste;Rio Grande do Norte;RN;87787
+2022;UF;Nordeste;Paraíba;PB;104139
+2022;UF;Nordeste;Pernambuco;PE;186454
+2022;UF;Nordeste;Alagoas;AL;65225
+2022;UF;Nordeste;Sergipe;SE;56541
+2022;UF;Nordeste;Bahia;BA;266842
+2022;Região;Sudeste;;;1169311
+2022;UF;Sudeste;Minas Gerais;MG;312772
+2022;UF;Sudeste;Espírito Santo;ES;63855
+2022;UF;Sudeste;Rio de Janeiro;RJ;250272
+2022;UF;Sudeste;São Paulo;SP;542412
+2022;Região;Sul;;;384228
+2022;UF;Sul;Paraná;PR;149840
+2022;UF;Sul;Santa Catarina;SC;81942
+2022;UF;Sul;Rio Grande do Sul;RS;152446
+2022;Região;Centro-Oeste;;;310462
+2022;UF;Centro-Oeste;Mato Grosso do Sul;MS;44527
+2022;UF;Centro-Oeste;Mato Grosso;MT;59414
+2022;UF;Centro-Oeste;Goiás;GO;142742
+2022;UF;Centro-Oeste;Distrito Federal;DF;63779
+2023;Brasil;Brasil;;;3933955
+2023;Região;Norte;;;454772
+2023;UF;Norte;Rondônia;RO;36123
+2023;UF;Norte;Acre;AC;23940
+2023;UF;Norte;Amazonas;AM;92877
+2023;UF;Norte;Roraima;RR;9636
+2023;UF;Norte;Pará;PA;230509
+2023;UF;Norte;Amapá;AP;28499
+2023;UF;Norte;Tocantins;TO;33188
+2023;Região;Nordeste;;;1424505
+2023;UF;Nordeste;Maranhão;MA;167124
+2023;UF;Nordeste;Piauí;PI;99355
+2023;UF;Nordeste;Ceará;CE;242703
+2023;UF;Nordeste;Rio Grande do Norte;RN;100488
+2023;UF;Nordeste;Paraíba;PB;125522
+2023;UF;Nordeste;Pernambuco;PE;215251
+2023;UF;Nordeste;Alagoas;AL;84562
+2023;UF;Nordeste;Sergipe;SE;63233
+2023;UF;Nordeste;Bahia;BA;326267
+2023;Região;Sudeste;;;1305607
+2023;UF;Sudeste;Minas Gerais;MG;361561
+2023;UF;Sudeste;Espírito Santo;ES;73862
+2023;UF;Sudeste;Rio de Janeiro;RJ;281527
+2023;UF;Sudeste;São Paulo;SP;588657
+2023;Região;Sul;;;416416
+2023;UF;Sul;Paraná;PR;165989
+2023;UF;Sul;Santa Catarina;SC;90312
+2023;UF;Sul;Rio Grande do Sul;RS;160115
+2023;Região;Centro-Oeste;;;332655
+2023;UF;Centro-Oeste;Mato Grosso do Sul;MS;47346
+2023;UF;Centro-Oeste;Mato Grosso;MT;64000
+2023;UF;Centro-Oeste;Goiás;GO;149894
+2023;UF;Centro-Oeste;Distrito Federal;DF;71415
+2024;Brasil;Brasil;;;4332944
+2024;Região;Norte;;;489138
+2024;UF;Norte;Rondônia;RO;38743
+2024;UF;Norte;Acre;AC;25980
+2024;UF;Norte;Amazonas;AM;96776
+2024;UF;Norte;Roraima;RR;12698
+2024;UF;Norte;Pará;PA;249687
+2024;UF;Norte;Amapá;AP;30066
+2024;UF;Norte;Tocantins;TO;35188
+2024;Região;Nordeste;;;1541271
+2024;UF;Nordeste;Maranhão;MA;180006
+2024;UF;Nordeste;Piauí;PI;108036
+2024;UF;Nordeste;Ceará;CE;251476
+2024;UF;Nordeste;Rio Grande do Norte;RN;101972
+2024;UF;Nordeste;Paraíba;PB;129726
+2024;UF;Nordeste;Pernambuco;PE;233360
+2024;UF;Nordeste;Alagoas;AL;90979
+2024;UF;Nordeste;Sergipe;SE;66357
+2024;UF;Nordeste;Bahia;BA;379359
+2024;Região;Sudeste;;;1406542
+2024;UF;Sudeste;Minas Gerais;MG;397467
+2024;UF;Sudeste;Espírito Santo;ES;74730
+2024;UF;Sudeste;Rio de Janeiro;RJ;288765
+2024;UF;Sudeste;São Paulo;SP;645580
+2024;Região;Sul;;;551844
+2024;UF;Sul;Paraná;PR;179620
+2024;UF;Sul;Santa Catarina;SC;94505
+2024;UF;Sul;Rio Grande do Sul;RS;277719
+2024;Região;Centro-Oeste;;;344149
+2024;UF;Centro-Oeste;Mato Grosso do Sul;MS;51115
+2024;UF;Centro-Oeste;Mato Grosso;MT;67823
+2024;UF;Centro-Oeste;Goiás;GO;151941
+2024;UF;Centro-Oeste;Distrito Federal;DF;73270
+2025;Brasil;Brasil;;;4810772
+2025;Região;Norte;;;562034
+2025;UF;Norte;Rondônia;RO;46993
+2025;UF;Norte;Acre;AC;28405
+2025;UF;Norte;Amazonas;AM;110536
+2025;UF;Norte;Roraima;RR;14155
+2025;UF;Norte;Pará;PA;290982
+2025;UF;Norte;Amapá;AP;32561
+2025;UF;Norte;Tocantins;TO;38402
+2025;Região;Nordeste;;;1737279
+2025;UF;Nordeste;Maranhão;MA;212511
+2025;UF;Nordeste;Piauí;PI;119964
+2025;UF;Nordeste;Ceará;CE;276827
+2025;UF;Nordeste;Rio Grande do Norte;RN;112806
+2025;UF;Nordeste;Paraíba;PB;143454
+2025;UF;Nordeste;Pernambuco;PE;267419
+2025;UF;Nordeste;Alagoas;AL;98716
+2025;UF;Nordeste;Sergipe;SE;74980
+2025;UF;Nordeste;Bahia;BA;430602
+2025;Região;Sudeste;;;1632601
+2025;UF;Sudeste;Minas Gerais;MG;469409
+2025;UF;Sudeste;Espírito Santo;ES;86026
+2025;UF;Sudeste;Rio de Janeiro;RJ;327936
+2025;UF;Sudeste;São Paulo;SP;749230
+2025;Região;Sul;;;491567
+2025;UF;Sul;Paraná;PR;195153
+2025;UF;Sul;Santa Catarina;SC;109773
+2025;UF;Sul;Rio Grande do Sul;RS;186641
+2025;Região;Centro-Oeste;;;387291
+2025;UF;Centro-Oeste;Mato Grosso do Sul;MS;58031
+2025;UF;Centro-Oeste;Mato Grosso;MT;80532
+2025;UF;Centro-Oeste;Goiás;GO;167465
+2025;UF;Centro-Oeste;Distrito Federal;DF;81263

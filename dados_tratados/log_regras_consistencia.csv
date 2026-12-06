@@ -1,0 +1,17 @@
+﻿checagem;linhas_avaliadas;violacoes
+participantes >= 0;1815;0
+nota média entre 0 e 1000;1815;0
+mínimo <= média <= máximo;1815;0
+mínimo <= mediana <= máximo;1815;0
+desvio padrão >= 0;1815;0
+inscritos >= 0;363;0
+contagens de presença >= 0;3267;0
+participantes <= inscritos;1815;0
+total da aba 1.2 = inscritos da aba 1.1;363;0
+situações de presença somam o total;363;3
+inscritos: UFs somam a região;55;0
+inscritos: regiões somam o Brasil;11;0
+participantes: UFs somam a região;275;0
+participantes: regiões somam o Brasil;55;0
+presença por situação: UFs somam a região;495;0
+presença por situação: regiões somam o Brasil;99;0
