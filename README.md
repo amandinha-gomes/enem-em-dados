@@ -52,9 +52,6 @@ Python · pandas · Google Colab · Power Query · Power BI · DAX · Figma
 ├── etapa02_enem_simples.ipynb   # ETL e análise exploratória
 ├── dados_tratados/              # CSVs gerados pelo notebook
 ├── projeto_enem_completo.pbix   # dashboard
+├── Documentacao_Tecnica_Enem.pdf  # documentação técnica
 └── README.md
 ```
-
-## Autoria
-
-Amanda Ferreira Gomes · Avaliação final de Business Intelligence, UniSENAI, com a professora Dra. Bethina da Rocha Camargo.
